@@ -1,9 +1,10 @@
 ﻿using AiBlogProject.WebApi.Context;
+namespace AiBlogProject.WebApi.Entities;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace AiBlogProject.WebApi.Controllers
-{
+
+
     [Route("api/[controller]")]
     [ApiController]
     public class CategoriesController : ControllerBase
@@ -22,6 +23,13 @@ namespace AiBlogProject.WebApi.Controllers
             var values = _context.Categories.ToList();
             return Ok(values);  
         }
-    }
+        [HttpPost]
+        public IActionResult CreateCategory(Category category)
+        {
+            _context.Categories.Add(category);
+            _context.SaveChanges();// değişikleri kaydet ve veritabanına gönder
+            return Ok("Kategori Ekleme İşlemi Başarılı");
+        }   
+    
 }
  
