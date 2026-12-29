@@ -29,7 +29,15 @@ using Microsoft.AspNetCore.Mvc;
             _context.Categories.Add(category);
             _context.SaveChanges();// değişikleri kaydet ve veritabanına gönder
             return Ok("Kategori Ekleme İşlemi Başarılı");
-        }   
-    
+        }
+    [HttpDelete]
+    public IActionResult DeleteCategory(int id)
+        {
+            var value = _context.Categories.Find(id);
+            _context.Categories.Remove(value);
+            _context.SaveChanges();
+            return Ok("Kategori Silme İşlemi Başarılı");
+    }
+
 }
  
