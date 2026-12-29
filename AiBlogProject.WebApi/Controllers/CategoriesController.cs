@@ -48,8 +48,9 @@ public class CategoriesController : ControllerBase
     [HttpPut]
     public IActionResult UpdateCategory(Category category)
     {
-        _context.Categories.Update(category); 
+        _context.Categories.Update(category);
         _context.SaveChanges();
         return Ok("Kategori Güncelleme İşlemi Başarılı");
     }
+
 }
