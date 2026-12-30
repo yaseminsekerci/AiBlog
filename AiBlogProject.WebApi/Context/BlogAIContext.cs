@@ -9,8 +9,7 @@ namespace AiBlogProject.WebApi.Context
             optionsBuilder.UseSqlServer("Server=DESKTOP-DI8CBL0\\SQLEXPRESS; initial catalog=AiBlogDb ;integrated security=True; TrustServerCertificate=True");
         }
         public DbSet<Category> Categories { get; set; }
-        public DbSet<Product> Products { get; set; }
-
+      
     }
 
     }
