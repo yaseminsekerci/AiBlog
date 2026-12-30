@@ -7,7 +7,7 @@
         public string CoverImageUrl { get; set; }   // Kapak fotoğrafı 
         public string MainImageUrl { get; set; }   
         public string Content { get; set; }   // Makale içeriği
-        public string CreateDate { get; set; }   // Makale oluşturulma tarihi
+        public DateTime CreateDate { get; set; }   // Makale oluşturulma tarihi
        
 
     }
