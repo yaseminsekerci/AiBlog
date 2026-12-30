@@ -3,7 +3,7 @@
     public class Contact
     {
         public int ContactId { get; set; }  
-        public int PhoneNumber1 { get; set; }   
+        public string  PhoneNumber1 { get; set; }   
          public string PhoneNumber2 { get; set; }   
         public string Email1 { get; set; }   
         public string Email2 { get; set; }
