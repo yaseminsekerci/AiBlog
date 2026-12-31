@@ -6,7 +6,8 @@ namespace AiBlogProject.WebUI.Controllers
     {
         public IActionResult Index()
         {
-            return View();
+            return View("~/Views/UILayout/Index.cshtml");
         }
+
     }
 }

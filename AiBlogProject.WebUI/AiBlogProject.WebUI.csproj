@@ -6,4 +6,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="ViewComponents\DeafultCompenents\" />
+    <Folder Include="Views\Shared\Components\_LayoutScriptComponentPartial\" />
+  </ItemGroup>
+
 </Project>

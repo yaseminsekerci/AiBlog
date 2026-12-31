@@ -1,4 +1,5 @@
-﻿@*
+﻿@using Microsoft.AspNetCore.Mvc.Rendering
+@*
     For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 *@
 @{
@@ -7,6 +8,7 @@
 
 <!DOCTYPE html>
 <html lang="zxx">
+    @await Component.InvokeAsync("_LayoutHeadComponentPartial")
     <head>
         <!--================= Meta tag =================-->
         <meta charset="utf-8">
@@ -1196,22 +1198,8 @@
             <span aria-hidden="true" class="fi-rr-arrow-small-up"></span>
         </div> 
         <!--================= Scroll to Top End =================-->
-
+    @await Component.InvokeAsync("_LayoutScriptComponentPartial")
         <!--================= Jquery latest version =================-->
-        <script src="assets/js/jquery.min.js"></script>
-        <!--================= Bootstrap js =================-->
-        <script src="assets/js/bootstrap.min.js"></script>
-        <!--================= Owl Carousel js =================-->
-        <script src="assets/js/owl.carousel.min.js"></script>
-        <!--================= Magnific Popup =================-->
-        <script src="assets/js/jquery.magnific-popup.min.js"></script>
-        <!--================= Wow js =================-->
-        <script src="assets/js/wow.min.js"></script>                
-        <!--================= Back menus js =================-->
-        <script src="assets/js/back-menus.js"></script>
-        <!--================= Plugins js =================-->
-        <script src="assets/js/plugins.js"></script>       
-		<!--================= Main js =================-->
-        <script src="assets/js/main.js"></script>
+      
     </body>
 </html>
